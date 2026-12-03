@@ -4,11 +4,11 @@ permalink: /
 author_profile: true
 ---
 
-**I am a biomedical trainee interested in understanding how genomic and immunological alterations contribute to cancer development and how these insights can be translated into more effective diagnostics and therapies**. My research integrates experimental molecular biology with computational genomics and bioinformatics to study cancer susceptibility, tumour–immune interactions, and the broader genetic basis of disease.
+**I am a biomedical research trainee interested in understanding how genetic and epigenetic changes contribute to cancer development and progression.** I am particularly interested in tumor evolution, therapy resistance, and how interactions between cancer cells and the immune system influence disease outcomes. I am also interested in how these processes can be targeted through immunotherapies, including cancer vaccines, immune checkpoint inhibitors, and CAR-T cell therapy.
 
-A central motivation behind my work is the persistent underrepresentation of African populations in global genomics research. I am particularly interested in pursuing scientifically rigorous research that addresses questions directly relevant to African communities and contributes to a more inclusive understanding of human disease biology.
+My interest in cancer research grew after attending professional development training at the Clinical Oncology Training Centre Africa, where I interacted with oncology experts from across Africa and the Mayo Clinic in the US. I became more aware of the challenges facing cancer care in Ghana, particularly limited access to modern treatments and local research into the biology of cancer. These experiences strengthened my interest in understanding the molecular changes that drive tumour development, progression, and treatment resistance, as well as exploring how these processes can be targeted through therapies such as cancer vaccines, immune checkpoint inhibitors, and CAR-T cell therapy.
 
-I am currently pursuing an MPhil in Biotechnology at Kwame Nkrumah University of Science and Technology (KNUST), Ghana, where my research focuses on the shared genetic architecture between syndromic orofacial clefts and hereditary cancer susceptibility using whole exome sequencing.
+I am currently pursuing an MPhil in Biotechnology at Kwame Nkrumah University of Science and Technology (KNUST), Ghana, where my research focuses on the cancer risks in Ghanaian cohort with syndromic orofacial clefts using whole-exome sequencing.
 
 ---
 
