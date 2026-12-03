@@ -55,7 +55,7 @@ HOW TO ADD PHOTOS
 
   <figure>
     <img src="/images/Clinical_oncology.JPG" alt="Oncology Training Workshop 2025">
-    <figcaption><strong> Clinical Oncology Training Centre</strong> · Kumasi, October 2025 · Training on multidisciplinary approaches in oncology to enhance patient outcomes, including challenges faced in underrepresented regions.</figcaption>
+    <figcaption><strong> Clinical Oncology Training Centre Africa</strong> · Kumasi, October 2025 · Training on multidisciplinary approaches in oncology to enhance patient outcomes, including challenges faced in underrepresented regions.</figcaption>
   </figure>
 
   <figure>
