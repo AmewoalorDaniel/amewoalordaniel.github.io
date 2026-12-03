@@ -22,7 +22,7 @@ After graduating with First Class Honours, I transitioned to full-time research.
 
 Alongside this work, I pursued independent computational projects exploring cancer biology and immunogenomics. One focused on design of *in silico* mRNA vaccine against hepatocellular carcinoma, while another investigated whether alterations in the oxeiptosis pathway could predict immunotherapy response and neoantigen vaccine candidacy in TCGA cohorts. Working on these projects pushed me to learn and apply existing multi-omics analysis pipelines, and sharpened my ability to think about biological problems from a systems-level perspective.
 
-My current MPhil research brings many of these interests together. Using **whole exome sequencing**, I investigate whether individuals with syndromic orofacial clefts carry rare germline variants in genes associated with hereditary cancer susceptibility. This question has real implications for cancer risk surveillance in affected Ghanaian families, and sits at the intersection of rare disease genetics, cancer genomics, and African population health.
+My current MPhil research brings many of these interests together. Using **whole exome sequencing**, I investigate whether individuals in families with syndromic orofacial clefts carry rare germline variants in genes associated with hereditary cancer susceptibility. This question has real implications for cancer risk surveillance in affected Ghanaian families, and sits at the intersection of rare disease genetics, cancer genomics, and African population health.
 
 ### Looking Forward
 
