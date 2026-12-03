@@ -26,7 +26,9 @@ My current MPhil research brings many of these interests together. Using **whole
 
 ### Looking Forward
 
-I hope to build a research career at the intersection of cancer genomics, tumour immunology, and human genetics, integrating computational and experimental approaches to understand how molecular alterations drive disease and how those discoveries can be translated into better diagnostics and therapies. I am especially motivated by the potential of genomics to improve health outcomes in African populations, whose genetic diversity and disease burden remain significantly underrepresented in global biomedical research.
+I hope to build a research career in cancer biology, focusing on how genetic and epigenetic alterations drive tumour development, progression, and resistance to treatment. I am particularly interested in tumour–immune interactions and understanding how cancer cells evade immune responses. I would like to investigate these questions using both computational and experimental approaches, with the aim of identifying molecular targets and exploring new therapeutic strategies, particularly cancer immunotherapies.
+
+In the long term, I hope to establish a cancer research programme in Ghana, where I can contribute to research, train young scientists, and build collaborations with other research groups. I want my work to contribute to a better understanding of cancer in African populations and support the development of research approaches that address the needs of patients in Ghana, Africa, and the world.
 
 ---
 
