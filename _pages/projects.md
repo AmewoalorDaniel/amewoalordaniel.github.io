@@ -16,7 +16,7 @@ The projects below represent the main studies through which I explore my broader
 
 Syndromic orofacial clefts arise from disruptions in craniofacial development, often caused by pathogenic variants in regulatory genes involved in human development and cellular homeostasis. Several of these genes have also been implicated in hereditary cancer susceptibility, suggesting a biological overlap between developmental disorders and cancer predisposition.
 
-My MPhil research investigates this connection using whole-exome sequencing in a Ghanaian cohort. The project aims to determine whether individuals with syndromic orofacial clefts carry rare germline variants in known cancer predisposition genes and whether shared genetic mechanisms underlie these apparently distinct conditions. Beyond its biological significance, the work has potential implications for cancer risk surveillance and genetic counselling in affected families. The study is ongoing.
+My MPhil research investigates this connection using whole-exome sequencing in a Ghanaian cohort. The project aims to determine whether individuals with syndromic orofacial clefts carry rare germline variants in known cancer predisposition genes. Beyond its biological significance, the work has potential implications for cancer risk surveillance and genetic counselling in affected families. The study is ongoing.
 
 <details>
 <summary><strong>Approach & Tools</strong></summary>
