@@ -4,7 +4,7 @@ permalink: /research/
 author_profile: true
 ---
 
-My research examines how genomic alterations and immune dysregulation drive cancer and other complex diseases at the intersection of cancer biology, immunology, human genetics, and computational biology, with a focus on clinically meaningful discoveries for underrepresented populations.
+My research interests lie in cancer biology, immunology, human genetics, and computational biology. I am interested in understanding how genetic and epigenetic alterations contribute to cancer development and progression, how tumours interact with the immune system, and how these processes influence treatment response. I am particularly interested in combining genomic and molecular approaches to understand disease mechanisms and identify opportunities for better diagnosis and treatment.
 ---
 
 ### Cancer Immunology and Immunotherapy
@@ -15,7 +15,7 @@ My research examines how genomic alterations and immune dysregulation drive canc
 
 I am interested in understanding how the immune system can be harnessed and reprogrammed to recognise and eliminate tumour cells. In particular, I am fascinated by mechanisms of immune evasion, neoantigen expression, and the development of next-generation immunotherapies, including peptide and mRNA vaccines, immune checkpoint inhibitors, and adoptive cell-based therapies.
 
-A major focus of my research is improving tumour specificity and predicting patient response to immunotherapy through molecular characterisation of the tumour immune microenvironment. I am fascinated by how regulated cell death pathways, especially ferroptosis and oxeiptosis, influence tumour-associated immune cell states and whether these pathways can be therapeutically targeted to enhance anti-tumour immunity.
+A major focus of my research is improving tumour specificity and predicting patient response to immunotherapy through molecular characterisation of the tumour immune microenvironment. I am fascinated by how regulated cell death pathways, especially oxeiptosis, influence tumour-associated immune cell states and whether this pathway can be therapeutically targeted to enhance anti-tumour immunity.
 
 ---
 
@@ -24,9 +24,9 @@ A major focus of my research is improving tumour specificity and predicting pati
 <!-- <img src="/images/tumour-microenvironment.png" alt="Tumour microenvironment"
      style="float:right; width:300px; margin:0 0 15px 25px; border-radius:6px;"> -->
 
-I seek to understand how somatic mutations, copy-number alterations, and disruptions in driver genes reshape the tumour microenvironment and influence immune behaviour in cancers. I am particularly interested in how genomic and immunological features interact to define tumour progression, therapeutic response, and potential vulnerabilities that can be exploited therapeutically.
+I am interested in how genetic and epigenetic alterations shape tumour development, progression, and evolution. This includes understanding how somatic mutations, copy-number alterations, and changes in gene regulation influence tumour behaviour, therapeutic response, and the development of treatment resistance.
 
-My recent work has focused on characterizing oxeiptosis pathway alterations and their functional heterogeneity across multiple cancer types. I aim to investigate how genomic alterations in oxeiptosis genes influence immune landscapes and how this knowledge can guide neoantigen discovery, patient stratification, and precision immunotherapy design.
+My computational cancer research has included investigating alterations in the oxeiptosis pathway across different cancer types and their associations with tumour immune characteristics and potential immunotherapy responses. I am interested in extending this work to understand how genomic alterations influence the tumour microenvironment, reveal potential therapeutic vulnerabilities, and inform patient stratification.
 
 ---
 
@@ -46,13 +46,15 @@ I focus on how rare germline variants contribute to distinct disease phenotypes,
 <!-- <img src="/images/computational-biology.png" alt="Computational biology"
      style="float:right; width:300px; margin:0 0 15px 25px; border-radius:6px;"> -->
 
-I use computational biology and multi-omics integration to understand disease at a systems level. By integrating transcriptomic, genomic, and single cell sequencing data, I examine how molecular heterogeneity shapes disease progression, immune behaviour, and treatment outcomes.
+I use computational biology and bioinformatics to investigate complex biological questions. My interests include analysing genomic and transcriptomic data, integrating molecular datasets, and examining how genetic alterations relate to gene expression, immune cell composition, and disease outcomes.
+
+I am particularly interested in using these approaches to study tumour heterogeneity, identify potential neoantigens, investigate immune-related pathways, and understand differences in treatment response. I also hope to strengthen my experience with single-cell analysis and integrate computational findings with experimental studies of cancer biology.
 
 ---
 
 ### Translational and Global Health Research
 
-Underlying all of my research interests is a strong commitment to translational science and global health relevance. I am motivated by the challenge of moving genomic and immunological discoveries toward clinically actionable insights, particularly in resource-limited settings and for diseases that disproportionately affect African populations.
+I am interested in research that connects discoveries in cancer biology with improvements in cancer diagnosis and treatment. This is particularly important in Ghana, where limited research into the molecular basis of cancer and restricted access to some modern treatment options present challenges for cancer care.
 
 Rigorous basic science and real world clinical impact are not separate goals; they are deeply connected.  I aim to produce research that is scientifically robust, globally relevant, and capable of improving healthcare outcomes in underrepresented communities.
 
